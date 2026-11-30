@@ -1,0 +1,16 @@
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+
+# Kubernetes secrets and credentials
+secrets/
+*.secret.yaml
+*.kubeconfig
+
+# Docker credentials
+.docker/
+
+# Kubernetes Secret manifests
+secret*.yaml
+secret*.yml
